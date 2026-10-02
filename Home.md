@@ -1,0 +1,2 @@
+**# Welcome to the birthday gift.**
+It was merely presented as a tiny gift for someone special because I couldn't give anything physically. Though, I'm still writing for the future no matter what it holds.
